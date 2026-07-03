@@ -1,0 +1,144 @@
+body {
+    background-image: url(https://windowscustomization.com/wp-content/uploads/2018/08/star-wars.gif);
+    margin: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#menu {
+    background-color: #000
+    width:300px;
+    height:1500px;
+    text-align: center;
+    float: left;
+    margin-top: -20px;
+}
+
+.logo{
+    width:150px;
+    margin-top:70px;
+    border-radius:50%;
+    border:7px double #666;
+    box-shadow:5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+h1, h2 {
+    font-size:1.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:aliceblue;
+    font-family:  sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.links {
+text-decoration: none;
+font-size: 1.5rem;
+font-family: georgia,'Times New Roman', Times, serif;
+color:#fff;
+text-shadow: 3px 3px 3px rgb(0, 0, 0);
+display: flex;
+justify-content: center;
+padding: 1rem;
+}
+
+.links:hover {
+    background-color: #00000088;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+#info01{
+    background-color:#e0e0e0;
+    margin: 1rem 1rem 0.5rem 20rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+}
+
+#info02{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#info03{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#info04{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#info05{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#info06{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#info07{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#info08{
+    background-color: #e0e0e0;
+    margin: 1rem 1rem 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px;
+    width: 300px;
+    height: 100px;
+}
+
+#conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer {
+    background-color: #666;
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+    pagging: 0.5rem;
+    clear: both;
+}

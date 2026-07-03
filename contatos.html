@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+     <meta charset="UTF-8">
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="style_contatos.css">
+     <meta name="viewport" content="width=device-widt, initial-scale=1.0">
+     <link rel="shortcut icon" href="imagens/favicon_io/android-chrome-192x192.png">
+     <link rel="<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+<title> Contatos </title>
+
+</head>
+<body>
+
+    <header id="menu">
+    <img class="logo" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDNodzVjZ3VqcmYzMmh1YXd6anZsczR5Ymp3cm85NGM0a29iMjR5MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/q3ZBNmc4uNNXq/giphy.webp" width="200px">
+     
+    <h1>Portfólio e currículo </h1>
+
+    <h2> Larissa Farias de Oliveira </h2>
+    
+
+    <nav>
+    <a class="links" href="index.html"> Currículo </a>
+    <a class="links"class="links" href="portfolio.html"> Portfólio </a>
+    <a class="links" href="contatos.html"> Contatos </a>
+    </nav>
+    </header>
+
+    <div id="info01">
+    <h3>Informações pessoais</h3>
+
+    <ul>
+        <li> RUA Ordem Paranormal 27, São Paulo, 11 99270-1997, larissafarias2703@gmail.com, Brasileira, Solteira   
+        </li>
+    </ul>
+        </div>
+
+    <main>
+        <form action="mailto:larissafarias2703@gmail.com" method="post" enctype="text/plain">
+            <fieldset>
+            <legend> Identificação do Usuário </legend>
+        <p>
+            <label for="nome"> Nome:</label>
+            <input type="text" name="Nome" id="cnome" size="50" maxlength="50" placeholder="Digite aqui seu nome completo." required autocomplete="on" autofocus>
+        
+        </p>
+
+        <p>
+        <label for="Senha"> Senha </label>
+        <input type="password" nome="senha" id="csenha" size="10" max="8" placeholder="8 Digitos">
+        </p>
+
+        <p>
+        <label for="Email"> E-mail: </label>
+        <input type="Email" name="Email" id="cmail" id="cemail" size="36" max="30" placeholder="Digite o seu e-mail aqui" required>
+        </p>
+    </fieldset>
+
+        <fieldset>
+        <p>
+            <legend> Sexo </legend>
+            <P>
+                
+               <input type="radio" name="Sexo" id="cmasc">
+               <label for="Sexo"> Masculino </label>
+            </P>
+
+             <input type="radio" name="Sexo" checked id="cfem">
+               <label for="Sexo"> Feminino </label>
+        </p>
+            <input type="radio" name="Sexo" id="coutro">
+               <label for="Sexo"> Outro </label>
+        </fieldset>
+
+        <p>
+            </fieldset>
+            
+            <fieldset> 
+            <label for=""> Data de nascimento </label> 
+            <input type="date" name="data" id="cdata">
+        </p>
+        </fieldset>
+
+        <fieldset>
+        <legend> Endereço do Usuário</legend>
+        <p>
+            <label for=""> logradouro</label>
+            <input type="text" name="rua" id="crua" size="50" maxlength="50" placeholder="Rua., Av., Trav...">
+        </p>
+        <p>
+            <label for=""> Número: </label>
+            <input type="number" name="num" id="cnum" size="5" min="0" max="9999" step="1" value="1"> </p>
+            <p>
+                <label for=""> Estado:</label>
+                <select name="Estado" id="cestado"> 
+                <option value=""> Selecione um estado </option>
+                <option value="AL"> Alagoas </option>
+                <option value="AC">Acre</option>
+                <option value="AP">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espírito Santo</option>
+                <option value="GO">Goiás</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernambuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+</select>
+            </p>
+<label for=""> Cidade </label> 
+            <input type="city" name="cidade" id="ccidade" placeholder="Digite o nome da sua cidade aqui">
+            
+            </p>
+        </fieldset>
+    
+        <fieldset>
+            <legend> Mensagem do Usuário: </legend>
+
+            <p> 
+                <label for=""> Mensagem: </label> 
+            </p>
+
+            <p> 
+              <textarea name="msg" id="cmsg" cols="50" rows="10" placeholder="Digite aqui sua mensagem" required maxlength="1000">
+               </textarea>
+               
+            </p>
+            
+        </fieldset>
+        <br> 
+        <input type="button" value="Enviar" class="btn" name="Enviar">
+        <input type="reset" value="Limpar" class="btn" name="Limpar">
+                
+            </p>
+        </fieldset>
+
+        </form>
+    </main>
+    
+<br>
+<br>
+<br>
+   
+    
+    <footer>
+   © Portfólio - 2026 Designer: Larissa Farias
+
+    
+
+</nav>
+<br>
+<img src="imagens/instagram.png" width="30">
+<img src="imagens/facebook.png" width="30">
+<img src="imagens/linkedin.png" width="30">
+<img src="imagens/whatsapp.png" width="30">
+<img src="imagens/unibes.png" width="30">
+</footer>
+
+</body>
+</htmL>

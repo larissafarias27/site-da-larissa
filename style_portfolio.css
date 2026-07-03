@@ -1,0 +1,54 @@
+.grafico {
+     display: block;
+     margin-left: auto;
+     margin-right: auto;
+     width: 700px;
+     transition: width 0.8s;
+}
+
+body {
+    background-image: url(https://media.tenor.com/gH342qiII6MAAAAM/ahsoka-anakin.gif);
+    margin: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.grafico:hover {
+    width:900px;
+    
+}
+
+.logo2{
+    height: 175px;
+    width: 150px;px;
+    margin-top:70px;
+    border-radius:50%;
+    border:7px double #666;
+    box-shadow:5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.link2{
+    background-color: darkgray;
+    margin: 0.5rem;
+    margin-top: 1rem;
+    margin-right: 1rem;
+    margin-left: 21rem;
+    padding: 1rem 0.5rem;
+    border-radius: 1rem;
+    box-shadow: 5px 5px 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.link2 a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 1.3rem;
+    font-family:scans-se;
+}
+
+
+
